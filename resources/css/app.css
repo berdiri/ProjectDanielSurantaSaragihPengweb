@@ -1,0 +1,40 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+/* Dashboard styles */
+.dashboard-container { max-width: 980px; margin: 0 auto; }
+.dashboard-hero { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:12px; }
+.dashboard-hero .lead { color:#374151; font-size:14px; }
+.role-badge{display:inline-block;padding:6px 10px;border-radius:999px;background:#eef2ff;color:#1e3a8a;font-weight:600;font-size:13px;margin-left:8px}
+
+.dashboard-grid{display:flex;flex-wrap:wrap;gap:16px;margin-top:12px}
+.stat-card{background:linear-gradient(180deg,#ffffff,#fbfdff);border:1px solid #e6eef9;padding:16px;border-radius:8px;min-width:180px;box-shadow:0 6px 18px rgba(15,23,42,0.03)}
+.stat-title{font-size:12px;color:#6b7280}
+.stat-value{font-weight:700;font-size:20px;color:#0f172a;margin-top:6px}
+.stat-link{font-size:13px;color:#2563eb;display:inline-block;margin-top:8px}
+
+.dashboard-section{margin-top:18px}
+.dashboard-section h3{font-size:14px;margin-bottom:8px;color:#0f172a}
+.recent-list li{margin-bottom:6px;color:#374151}
+
+.krs-table{width:100%;border-collapse:collapse;margin-top:8px}
+.krs-table th{font-size:12px;color:#6b7280;text-align:left;padding:10px;border-bottom:1px solid #e6eef9}
+.krs-table td{padding:10px;border-bottom:1px solid #f1f5f9;color:#0f172a}
+.krs-table tr:nth-child(even){background:#fbfdff}
+.krs-empty{color:#6b7280;padding:8px}
+
+@media (max-width:720px){
+    .dashboard-hero{flex-direction:column;align-items:flex-start}
+    .dashboard-grid{flex-direction:column}
+    .stat-card{min-width:unset;width:100%}
+}
+
